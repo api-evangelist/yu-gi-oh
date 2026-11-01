@@ -1,4 +1,4 @@
-# YGOPRODeck (yu-gi-oh)
+# YGOPRODeck
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,80 +66,184 @@
 
 YGOPRODeck is a community-run Yu-Gi-Oh! TCG database and deck-sharing platform that exposes a free, public REST API (v7) for querying every Yu-Gi-Oh! card, archetype, card set, banlist status, format legality, market price, and card image. The API is the canonical open data source used by community deck builders, mobile apps, Discord bots, simulators, and analytics tools across the Yu-Gi-Oh! ecosystem.
 
-**APIs.json:** [https://ygoprodeck.com/api-guide/](https://ygoprodeck.com/api-guide/)
+**Areas:** Games · Trading Card Games · Yu Gi Oh · Card Database · Open Data · Community API · Public APIs
 
-## Tags
+## YGOPRODeck on APIs.io
 
-- Games
-- Trading Card Games
-- Yu Gi Oh
-- Card Database
-- Open Data
-- Community API
-- Public APIs
+Everything profiled for YGOPRODeck is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/yu-gi-oh/](https://apis.io/providers/yu-gi-oh/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (5)
 
-- **Created:** 2026-05-28
-- **Modified:** 2026-05-30
+- [YGOPRODeck Archetypes API](https://apis.io/apis/yu-gi-oh/yu-gi-oh-archetypes-api/) — Recognised Yu-Gi-Oh! archetype catalog.
+- [YGOPRODeck Card Sets API](https://apis.io/apis/yu-gi-oh/yu-gi-oh-card-sets-api/) — Yu-Gi-Oh! card set catalog and per-print details.
+- [YGOPRODeck Cards API](https://apis.io/apis/yu-gi-oh/yu-gi-oh-cards-api/) — Card search, filtering, and metadata retrieval.
+- [YGOPRODeck Database API](https://apis.io/apis/yu-gi-oh/yu-gi-oh-database-api/) — Database version and freshness information.
+- [YGOPRODeck Reference Data API](https://apis.io/apis/yu-gi-oh/yu-gi-oh-reference-data-api/) — Valid value enumerations used by the search engine.
 
-## APIs
+### Published properties
 
-### YGOPRODeck Card Database API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The v7 REST API for the YGOPRODeck Yu-Gi-Oh! card database. Provides card search and filtering across every printed Yu-Gi-Oh! card, full card metadata (type, race, attribute, level, link, link markers, ATK/DEF, archetype, banlist, format legality), card sets and release info, archetypes, valid value enumerations, database version, and a random card endpoint. Free, no API key required, 20 requests per second per IP.
+#### Agentic access (1)
 
-- **Human URL:** [https://ygoprodeck.com/api-guide/](https://ygoprodeck.com/api-guide/)
-- **Base URL:** `https://db.ygoprodeck.com/api/v7`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Yu Gi Oh Agentic Access](https://apis.io/agentic-access/yu-gi-oh/yu-gi-oh-agentic-access/)
 
-- Games
-- Trading Card Games
-- Yu Gi Oh
-- Card Database
-- Card Search
-- Archetypes
-- Card Sets
-- Pricing
+#### JSON Schema (15)
 
-#### Properties
+The data models the API reads and writes.
 
-- [Documentation](https://ygoprodeck.com/api-guide/)
-- [Documentation](https://ygoprodeck.com/api-guide-supplemental/)
-- [OpenAPI](openapi/yu-gi-oh-ygoprodeck-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/yu-gi-oh-ygoprodeck.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/yu-gi-oh-ygoprodeck.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Sign Up](https://ygoprodeck.com/account/)
-- [SDK](https://github.com/Yeet195/pygo_API)
-- [SDK](https://github.com/kaangiray26/pydeck)
-- [SDK](https://github.com/RonaldTheodoro/ygoprodeck-api-client)
-- [SDK](https://github.com/TheAnachronism/YGOPRODeck-Api-Wrapper)
-- [SDK](https://github.com/MordechaiHadad/ygopro.NET)
-- [SDK](https://github.com/whdzera/ygoprodeck)
-- [Code Examples](https://github.com/fferegrino/yu-gi-oh)
-- [Code Examples](https://github.com/usersina/YGOCards_Downloader)
-- [Webhook](https://ygoprodeck.com/api-guide/)
+- [Archetype](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-archetype/)
+- [Card](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card/)
+- [CardClassValues](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-class-values/)
+- [CardImage](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-image/)
+- [CardMiscInfo](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-misc-info/)
+- [CardPrice](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-price/)
+- [CardPrintingEntry](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-printing-entry/)
+- [CardSearchResponse](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-search-response/)
+- [CardSet](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-set/)
+- [CardSetPrint](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-set-print/)
+- [CardTypeEntry](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-type-entry/)
+- [CardValues](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-card-values/)
+- [DatabaseVersion](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-database-version/)
+- [MonsterValues](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-monster-values/)
+- [SearchMeta](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-search-meta/)
 
-## Common Properties
+#### JSON Structure (15)
+
+Data models expressed in JSON Structure.
+
+- [Ygoprodeck Api Archetype Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-archetype-structure/)
+- [Ygoprodeck Api Card Class Values Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-class-values-structure/)
+- [Ygoprodeck Api Card Image Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-image-structure/)
+- [Ygoprodeck Api Card Misc Info Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-misc-info-structure/)
+- [Ygoprodeck Api Card Price Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-price-structure/)
+- [Ygoprodeck Api Card Printing Entry Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-printing-entry-structure/)
+- [Ygoprodeck Api Card Search Response Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-search-response-structure/)
+- [Ygoprodeck Api Card Set Print Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-set-print-structure/)
+- [Ygoprodeck Api Card Set Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-set-structure/)
+- [Ygoprodeck Api Card Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-structure/)
+- [Ygoprodeck Api Card Type Entry Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-type-entry-structure/)
+- [Ygoprodeck Api Card Values Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-card-values-structure/)
+- [Ygoprodeck Api Database Version Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-database-version-structure/)
+- [Ygoprodeck Api Monster Values Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-monster-values-structure/)
+- [Ygoprodeck Api Search Meta Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-search-meta-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Yu Gi Oh Ygoprodeck Context](https://apis.io/jsonld/yu-gi-oh/yu-gi-oh-ygoprodeck-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Yu Gi Oh Vocabulary](https://apis.io/vocabularies/yu-gi-oh/yu-gi-oh-vocabulary/)
+
+#### Examples (15)
+
+Example requests and responses.
+
+- [Ygoprodeck Api Archetype Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-archetype-example/)
+- [Ygoprodeck Api Card Class Values Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-class-values-example/)
+- [Ygoprodeck Api Card Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-example/)
+- [Ygoprodeck Api Card Image Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-image-example/)
+- [Ygoprodeck Api Card Misc Info Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-misc-info-example/)
+- [Ygoprodeck Api Card Price Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-price-example/)
+- [Ygoprodeck Api Card Printing Entry Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-printing-entry-example/)
+- [Ygoprodeck Api Card Search Response Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-search-response-example/)
+- [Ygoprodeck Api Card Set Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-set-example/)
+- [Ygoprodeck Api Card Set Print Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-set-print-example/)
+- [Ygoprodeck Api Card Type Entry Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-type-entry-example/)
+- [Ygoprodeck Api Card Values Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-card-values-example/)
+- [Ygoprodeck Api Database Version Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-database-version-example/)
+- [Ygoprodeck Api Monster Values Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-monster-values-example/)
+- [Ygoprodeck Api Search Meta Example](https://apis.io/examples/yu-gi-oh/ygoprodeck-api-search-meta-example/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [YGOPRODeck Yu-Gi-Oh! Card Database Archetypes API](https://apis.io/collections/yu-gi-oh/open-yu-gi-oh-archetypes-api/)
+- [YGOPRODeck Yu-Gi-Oh! Card Database Archetypes Card Sets API](https://apis.io/collections/yu-gi-oh/open-yu-gi-oh-card-sets-api/)
+- [YGOPRODeck Yu-Gi-Oh! Card Database Archetypes Cards API](https://apis.io/collections/yu-gi-oh/open-yu-gi-oh-cards-api/)
+- [YGOPRODeck Yu-Gi-Oh! Card Archetypes Database API](https://apis.io/collections/yu-gi-oh/open-yu-gi-oh-database-api/)
+- [YGOPRODeck Yu-Gi-Oh! Card Database Archetypes Reference Data API](https://apis.io/collections/yu-gi-oh/open-yu-gi-oh-reference-data-api/)
+- [YGOPRODeck Yu-Gi-Oh! Card Database API](https://apis.io/collections/yu-gi-oh/open-yu-gi-oh-ygoprodeck/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [YGOPRODeck — jsonschema rules](https://apis.io/rules/yu-gi-oh/yu-gi-oh-jsonschema-spectral-rules/)
+- [YGOPRODeck API Rules](https://apis.io/rules/yu-gi-oh/yu-gi-oh-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Yu Gi Oh Domain Security](https://apis.io/security/yu-gi-oh/yu-gi-oh-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://ygoprodeck.com/)
 - [Documentation](https://ygoprodeck.com/api-guide/)
-- [Documentation](https://ygoprodeck.com/api-guide-supplemental/)
 - [Pricing](https://ygoprodeck.com/premium/)
-- [Public APIs Listing](https://github.com/public-apis/public-apis)
-- [Third Party Open A P I](https://github.com/magicDGS-gaming/ygoprodeck-openapi)
-- [Rate Limits](https://ygoprodeck.com/api-guide/)
-- [Tools](https://github.com/Doarakko/draw-action)
-- [Tools](https://github.com/Morphclue/ygo-bubble-tea)
-- [Tools](https://github.com/BillyCool/YGOPRODeckArchive)
-- [Tools](https://github.com/alisyedn/yugioh-mcp-server)
-- [Tools](https://github.com/ludoplex/yugioh-mcp-server)
-- [Vocabulary](vocabulary/yu-gi-oh-vocabulary.yml)
-- [JSON-LD](json-ld/yu-gi-oh-ygoprodeck-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/yu-gi-oh-rules.yml)
+- [Blog](https://ygoprodeck.com/category/format-article/news)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 28.1** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 23.4 |
+| Contract governance | 27.3 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 23.7 |
+
+**Agent readiness 30.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.8** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/yu-gi-oh/](https://apis.io/providers/yu-gi-oh/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for YGOPRODeck: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/yu-gi-oh/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
