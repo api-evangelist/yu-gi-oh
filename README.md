@@ -88,9 +88,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Yu Gi Oh Agentic Access](https://apis.io/agentic-access/yu-gi-oh/yu-gi-oh-agentic-access/)
+- [YGOPRODeck Agentic Access](https://apis.io/agentic-access/yu-gi-oh/yu-gi-oh-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (22)
 
 The data models the API reads and writes.
 
@@ -109,6 +109,13 @@ The data models the API reads and writes.
 - [DatabaseVersion](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-database-version/)
 - [MonsterValues](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-monster-values/)
 - [SearchMeta](https://apis.io/schemas/yu-gi-oh/ygoprodeck-api-search-meta/)
+- [Archetype](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-archetype/)
+- [Card](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-card/)
+- [CardSearchResponse](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-card-search-response/)
+- [CardSet](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-card-set/)
+- [CardSetPrint](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-card-set-print/)
+- [CardValues](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-card-values/)
+- [DatabaseVersion](https://apis.io/schemas/yu-gi-oh/yu-gi-oh-database-version/)
 
 #### JSON Structure (15)
 
@@ -130,10 +137,11 @@ Data models expressed in JSON Structure.
 - [Ygoprodeck Api Monster Values Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-monster-values-structure/)
 - [Ygoprodeck Api Search Meta Structure](https://apis.io/json-structure/yu-gi-oh/ygoprodeck-api-search-meta-structure/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Yu Gi Oh Context](https://apis.io/jsonld/yu-gi-oh/yu-gi-oh-context/)
 - [Yu Gi Oh Ygoprodeck Context](https://apis.io/jsonld/yu-gi-oh/yu-gi-oh-ygoprodeck-context/)
 
 #### Vocabulary (1)
@@ -184,7 +192,7 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Yu Gi Oh Domain Security](https://apis.io/security/yu-gi-oh/yu-gi-oh-domain-security/)
+- [YGOPRODeck Domain Security](https://apis.io/security/yu-gi-oh/yu-gi-oh-domain-security/)
 
 ## Where to find this API
 
@@ -193,22 +201,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://ygoprodeck.com/)
 - [Documentation](https://ygoprodeck.com/api-guide/)
 - [Pricing](https://ygoprodeck.com/premium/)
+- [Support](https://ygoprodeck.com/help/)
+- [Changelog](https://ygoprodeck.com/changelog/)
 - [Blog](https://ygoprodeck.com/category/format-article/news)
+- [Privacy policy](https://ygoprodeck.com/privacy-policy/)
+- [GitHub](https://github.com/YGOPRODeck)
+- [Status](https://status.ygoprodeck.com/status/ygoprodeck)
 
 ## API Evangelist rating
 
-**Kin Score 28.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 25.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 23.4 |
+| Discoverability | 71.4 |
+| Contract quality | 24.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 30.3** — agent-ready
+**Agent readiness 27.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,7 +234,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -231,8 +244,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Government & Public Sector
+**Regulatory alignment 4.9** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/yu-gi-oh/](https://apis.io/providers/yu-gi-oh/).
 
